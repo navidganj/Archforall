@@ -1,0 +1,6 @@
+{
+  "name": "معمارینو | Memarino",
+  "description": "پلتفرم جامع مدیریت پروژه، برآورد هوشمند هزینه، طراحی با هوش مصنوعی و رزرو آنلاین معماران ایران",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
